@@ -1,0 +1,8 @@
+{
+ "name": "Preisschild", "width_mm": 40, "height_mm": 30, "next_id": 4,
+ "elements": [
+  {"id": 1, "x": 2, "y": 1.5, "w": 36, "h": 5, "rotation": 0, "kind": {"type": "Text", "text": "Bio-Äpfel 1 kg", "size_pt": 9, "bold": false, "align": "Center"}},
+  {"id": 2, "x": 2, "y": 6.5, "w": 36, "h": 11, "rotation": 0, "kind": {"type": "Text", "text": "2,99 €", "size_pt": 22, "bold": true, "align": "Center"}},
+  {"id": 3, "x": 4, "y": 18, "w": 32, "h": 10.5, "rotation": 0, "kind": {"type": "Barcode", "data": "400638133393", "format": "Ean13", "text_pos": "Below"}}
+ ]
+}

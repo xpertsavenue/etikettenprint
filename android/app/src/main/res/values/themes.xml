@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window theme before Compose draws: surface colour of Xprts Ave, so no white flash in dark mode. -->
+    <style name="Theme.EtikettenStudio" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F6FAF6</item>
+    </style>
+</resources>

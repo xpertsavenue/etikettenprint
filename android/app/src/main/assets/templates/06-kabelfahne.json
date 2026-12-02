@@ -1,0 +1,8 @@
+{
+ "name": "Kabelfahne", "width_mm": 40, "height_mm": 30, "next_id": 4,
+ "elements": [
+  {"id": 1, "x": 2, "y": 8, "w": 16, "h": 14, "rotation": 0, "kind": {"type": "Text", "text": "Router\nLAN 1", "size_pt": 12, "bold": true, "align": "Center"}},
+  {"id": 2, "x": 6.5, "y": 14.5, "w": 27, "h": 1, "rotation": 90, "kind": {"type": "Shape", "shape": "Line", "stroke_mm": 0.3, "style": "Dashed"}},
+  {"id": 3, "x": 23, "y": 8, "w": 14, "h": 14, "rotation": 0, "kind": {"type": "Qr", "data": "Router LAN 1", "ecc": "M"}}
+ ]
+}

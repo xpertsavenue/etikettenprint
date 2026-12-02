@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A white label with a hole, a text line and barcode bars. -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30,36 L66,36 L80,54 L66,72 L30,72 Q27,72 27,69 L27,39 Q27,36 30,36 Z" />
+    <path android:fillColor="#016E53" android:pathData="M68,50 a4,4 0 1,0 0.01,0 Z" />
+    <path android:fillColor="#016E53" android:pathData="M33,42h24v4h-24z" />
+    <path android:fillColor="#016E53" android:pathData="M33,51h2v15h-2z M37,51h1v15h-1z M40,51h3v15h-3z M45,51h1v15h-1z M48,51h2v15h-2z M52,51h1v15h-1z M55,51h3v15h-3z" />
+</vector>

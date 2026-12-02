@@ -1,0 +1,11 @@
+{
+ "name": "Vorratsglas", "width_mm": 50, "height_mm": 30, "next_id": 7,
+ "elements": [
+  {"id": 1, "x": 1, "y": 1.5, "w": 48, "h": 27, "rotation": 0, "kind": {"type": "Frame", "style": "Rounded", "stroke_mm": 0.5}},
+  {"id": 2, "x": 3.5, "y": 5, "w": 8, "h": 8, "rotation": 0, "kind": {"type": "Icon", "icon": "Heart"}},
+  {"id": 3, "x": 13, "y": 3.5, "w": 34, "h": 8, "rotation": 0, "kind": {"type": "Text", "text": "Erdbeeren", "size_pt": 14, "bold": true, "align": "Left"}},
+  {"id": 4, "x": 13, "y": 11, "w": 34, "h": 5, "rotation": 0, "kind": {"type": "Text", "text": "Selbst gemacht", "size_pt": 8, "bold": false, "align": "Left"}},
+  {"id": 5, "x": 4, "y": 17.5, "w": 42, "h": 4.5, "rotation": 0, "kind": {"type": "Time", "prefix": "Abgefüllt am ", "format": "dd.MM.yyyy", "live": true, "offset_days": 0, "style": {"size_pt": 8, "bold": false, "align": "Left"}}},
+  {"id": 6, "x": 4, "y": 22, "w": 42, "h": 4.5, "rotation": 0, "kind": {"type": "Time", "prefix": "Haltbar bis ", "format": "dd.MM.yyyy", "live": true, "offset_days": 365, "style": {"size_pt": 8, "bold": true, "align": "Left"}}}
+ ]
+}

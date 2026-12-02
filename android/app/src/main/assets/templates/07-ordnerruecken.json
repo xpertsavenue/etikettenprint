@@ -1,0 +1,10 @@
+{
+ "name": "Ordnerrücken", "width_mm": 50, "height_mm": 80, "next_id": 6,
+ "elements": [
+  {"id": 1, "x": 1, "y": 1.5, "w": 48, "h": 77, "rotation": 0, "kind": {"type": "Frame", "style": "Single", "stroke_mm": 0.5}},
+  {"id": 2, "x": 3, "y": 4, "w": 44, "h": 11, "rotation": 0, "kind": {"type": "Text", "text": "2026", "size_pt": 20, "bold": true, "align": "Center"}},
+  {"id": 3, "x": 5, "y": 16, "w": 40, "h": 1, "rotation": 0, "kind": {"type": "Shape", "shape": "Line", "stroke_mm": 0.3, "style": "Solid"}},
+  {"id": 4, "x": -3, "y": 36, "w": 56, "h": 16, "rotation": 270, "kind": {"type": "Text", "text": "Finanzen", "size_pt": 28, "bold": true, "align": "Center"}},
+  {"id": 5, "x": 3, "y": 72, "w": 44, "h": 5, "rotation": 0, "kind": {"type": "Text", "text": "Belege und Steuer", "size_pt": 9, "bold": false, "align": "Center"}}
+ ]
+}

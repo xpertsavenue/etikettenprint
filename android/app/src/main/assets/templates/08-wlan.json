@@ -1,0 +1,9 @@
+{
+ "name": "QR-WLAN", "width_mm": 50, "height_mm": 30, "next_id": 5,
+ "elements": [
+  {"id": 1, "x": 2, "y": 5, "w": 20, "h": 20, "rotation": 0, "kind": {"type": "Qr", "data": "WIFI:T:WPA;S:MeinWLAN;P:Passwort123;;", "ecc": "M"}},
+  {"id": 2, "x": 24, "y": 3, "w": 24, "h": 7, "rotation": 0, "kind": {"type": "Text", "text": "WLAN", "size_pt": 14, "bold": true, "align": "Left"}},
+  {"id": 3, "x": 24, "y": 11, "w": 25, "h": 5, "rotation": 0, "kind": {"type": "Text", "text": "Netz: MeinWLAN", "size_pt": 7, "bold": false, "align": "Left"}},
+  {"id": 4, "x": 24, "y": 17, "w": 25, "h": 9, "rotation": 0, "kind": {"type": "Text", "text": "Passwort:\nPasswort123", "size_pt": 7, "bold": false, "align": "Left"}}
+ ]
+}

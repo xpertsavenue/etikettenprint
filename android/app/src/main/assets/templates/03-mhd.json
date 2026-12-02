@@ -1,0 +1,8 @@
+{
+ "name": "MHD +7 Tage", "width_mm": 40, "height_mm": 30, "next_id": 4,
+ "elements": [
+  {"id": 1, "x": 2, "y": 3, "w": 36, "h": 5.5, "rotation": 0, "kind": {"type": "Text", "text": "Verbrauchen bis", "size_pt": 10, "bold": true, "align": "Center"}},
+  {"id": 2, "x": 1, "y": 10, "w": 38, "h": 9, "rotation": 0, "kind": {"type": "Time", "prefix": "", "format": "dd.MM.yyyy", "live": true, "offset_days": 7, "style": {"size_pt": 16, "bold": true, "align": "Center"}}},
+  {"id": 3, "x": 2, "y": 21, "w": 36, "h": 5, "rotation": 0, "kind": {"type": "Time", "prefix": "Geöffnet am ", "format": "dd.MM.yyyy", "live": true, "offset_days": 0, "style": {"size_pt": 7, "bold": false, "align": "Center"}}}
+ ]
+}
