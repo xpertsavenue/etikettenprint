@@ -9,3 +9,4 @@ Kommt nichts oder Zeichensalat heraus, unter „Druckersprache“ die andere Spr
 Das eigene Protokoll des Originals ist nicht bekannt. Deshalb nutzt die App diese zwei verbreiteten Druckersprachen.
 
 **Neu bauen:** In diesem Ordner `gradlew assembleRelease` ausführen (Android-SDK und JDK 17 nötig).
+Zum Signieren `keystore.properties` mit `storeFile`, `storePassword`, `keyAlias` und `keyPassword` in diesem Ordner anlegen.
